@@ -1,0 +1,51 @@
+# ===============================
+# Vivado / Xilinx Generated Files
+# ===============================
+*.jou
+*.log
+*.wdb
+*.str
+*.backup
+*.backup_proj
+*.xml
+*.rpt
+
+.Xil/
+.vivado/
+.webtalk/
+
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+
+# ===============================
+# Simulation Files
+# ===============================
+*.vcd
+*.fst
+*.wcfg
+xsim.dir/
+work/
+
+# ===============================
+# Bitstreams / Binaries
+# ===============================
+*.bit
+*.bin
+*.elf
+*.ltx
+
+# ===============================
+# OS / Editor Files
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Temporary / Misc
+# ===============================
+*~
+*.swp
