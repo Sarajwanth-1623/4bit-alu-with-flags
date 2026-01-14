@@ -34,18 +34,18 @@ This project is structured to reflect real-world RTL development workflows used 
 ## Folder Structure
 
 4bit-alu-with-flags/
-├─ src/
-│  ├─ rtl/
-│  │  └─ alu.v
-│  └─ tb/
-│     └─ tb_alu.v
-├─ docs/
-│  └─ Simulation/
-│     └─ waveform.png
-├─ scripts/
-├─ constraints/
-├─ .gitignore
-└─ README.md
+├── src/
+│ ├── rtl/
+│ │ └── alu.v
+│ └── tb/
+│ └── tb_alu.v
+├── docs/
+│ └── simulation/
+│ └── waveform.png
+├── scripts/
+├── constraints/
+├── .gitignore
+└── README.md
 
 ---
 
