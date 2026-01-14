@@ -85,7 +85,7 @@ Using Terminal (Batch Mode):
 
 Waveform screenshots validating ALU functionality are available in:
 
-docs/results/
+docs/Simulation/
 
 These results verify correct operation of arithmetic, logic, shift operations, and flag generation.
 
